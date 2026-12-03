@@ -148,7 +148,7 @@ export default function Programs() {
             ))}
           </div>
 
-          <div className="grid lg:grid-cols-2 gap-10 items-center" key={active} style={{ animation: 'fadeInUp 0.5s ease-out' }}>
+          <div className="grid lg:grid-cols-2 gap-10 items-start" key={active} style={{ animation: 'fadeInUp 0.5s ease-out' }}>
             <div className="relative">
               <img
                 src={p.img}
