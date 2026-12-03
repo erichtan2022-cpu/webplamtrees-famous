@@ -1,0 +1,17 @@
+.landing-page {
+  width: calc(100% + 4rem);
+  margin-left: -2rem;
+  text-align: left;
+  font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+}
+
+.font-landing-heading {
+  font-family: 'Fraunces', Georgia, serif;
+}
+
+@media (max-width: 640px) {
+  .landing-page {
+    width: calc(100% + 2rem);
+    margin-left: -1rem;
+  }
+}

@@ -15,6 +15,7 @@ import Admission from "./pages/Admission";
 import Blog from "./pages/Blog";
 import BlogPost from "./pages/BlogPost";
 import Contact from "./pages/Contact";
+import LandingPage from "./pages/LandingPage";
 import AdminLogin from "./pages/admin/Login";
 import AdminDashboard from "./pages/admin/Dashboard";
 import AdminBlogList from "./pages/admin/BlogList";
@@ -50,6 +51,11 @@ const App = () => (
             {/* Legacy 301 redirects */}
             <Route path="/admissions" element={<Navigate to="/id/pendaftaran" replace />} />
             <Route path="/admissions/" element={<Navigate to="/id/pendaftaran" replace />} />
+
+            {/* SEO landing pages */}
+            <Route path="/montessori-bsd" element={<LandingPage pageKey="montessori-bsd" />} />
+            <Route path="/tk-montessori-serpong" element={<LandingPage pageKey="tk-montessori-serpong" />} />
+            <Route path="/preschool-jelupang" element={<LandingPage pageKey="preschool-jelupang" />} />
 
             {/* Indonesian routes */}
             <Route path="/id/beranda" element={<LanguageProvider initialLang="id"><Home /></LanguageProvider>} />
