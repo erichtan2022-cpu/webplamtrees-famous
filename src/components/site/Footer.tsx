@@ -103,6 +103,9 @@ export const Footer = () => {
                 { key: 'admission' as const, id: 'Pendaftaran', en: 'Admission' },
                 { key: 'blog' as const, id: 'Blog', en: 'Blog' },
                 { key: 'contact' as const, id: 'Kontak', en: 'Contact' },
+                { key: 'landingBsd' as const, id: 'Sekolah Montessori BSD', en: 'Montessori School BSD' },
+                { key: 'landingTk' as const, id: 'TK Montessori Serpong', en: 'Montessori Kindergarten Serpong' },
+                { key: 'landingPreschool' as const, id: 'Preschool Jelupang', en: 'Preschool Jelupang' },
               ].map((l) => (
                 <li key={l.key}>
                   <Link

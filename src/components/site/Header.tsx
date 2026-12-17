@@ -27,6 +27,9 @@ export const Header = () => {
       key: 'programs', id: 'Program', en: 'Programs',
       children: [
         { key: 'method', id: 'Metode Montessori', en: 'Montessori Method' },
+        { key: 'landingBsd', id: 'Sekolah Montessori BSD', en: 'Montessori School BSD' },
+        { key: 'landingTk', id: 'TK Montessori Serpong', en: 'Montessori Kindergarten Serpong' },
+        { key: 'landingPreschool', id: 'Preschool Jelupang', en: 'Preschool Jelupang' },
       ],
     },
     { key: 'inclusion', id: 'Program Inklusi', en: 'Inclusion Program' },

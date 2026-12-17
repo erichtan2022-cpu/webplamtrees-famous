@@ -89,7 +89,11 @@ export default function LandingPage({ pageKey }: LandingPageProps) {
                 <button type="button" onClick={scrollToPrograms} className="inline-flex items-center justify-center rounded-full border border-[#4A7C59]/25 bg-white px-6 py-4 font-bold text-[#2D4A3E] transition hover:-translate-y-1 hover:border-[#4A7C59] hover:bg-[#F6F1E7]">{text(data.secondaryCta, lang)}</button>
               </div>
               <div className="mt-8 flex flex-wrap gap-x-5 gap-y-3 text-sm font-semibold text-[#4A7C59]">
-                {['Rasio 1:5', 'Lingkungan Terpersiapkan', 'Program Inklusi'].map((item) => <span key={item} className="inline-flex items-center gap-2"><Check className="h-4 w-4" />{item}</span>)}
+                {[
+                  { id: 'Rasio 1:5', en: '1:5 Ratio' },
+                  { id: 'Lingkungan Terpersiapkan', en: 'Prepared Environment' },
+                  { id: 'Program Inklusi', en: 'Inclusive Program' },
+                ].map((item) => <span key={item.id} className="inline-flex items-center gap-2"><Check className="h-4 w-4" />{item[lang]}</span>)}
               </div>
             </div>
             <div className="relative">

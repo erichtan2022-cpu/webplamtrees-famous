@@ -47,6 +47,12 @@ const staticRoutes = [
   ['/id/kontak', '/en/contact', '0.75', 'monthly'],
 ];
 
+const landingRoutes = [
+  ['/montessori-bsd', '0.95'],
+  ['/tk-montessori-serpong', '0.9'],
+  ['/preschool-jelupang', '0.9'],
+];
+
 // Static HTML documents served directly from /public/
 const staticDocs = [
   '/palmtrees_icp.html',
@@ -101,6 +107,11 @@ async function generate() {
       entries.push(urlEntry(idPath, { priority, changefreq, idAlt: idPath, enAlt: enPath }));
       entries.push(urlEntry(enPath, { priority, changefreq, idAlt: idPath, enAlt: enPath }));
     }
+  }
+
+  // SEO landing pages
+  for (const [path, priority] of landingRoutes) {
+    entries.push(urlEntry(path, { priority, changefreq: 'monthly' }));
   }
 
   // Blog posts

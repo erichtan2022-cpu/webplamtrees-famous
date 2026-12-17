@@ -27,7 +27,7 @@ export function LandingNavbar({ lang, onLanguageChange, onFormClick, programLabe
           <a href="#why" className="text-sm font-semibold text-[#5C5C5C] transition-colors hover:text-[#4A7C59]">{lang === 'id' ? 'Mengapa Kami' : 'Why Us'}</a>
           <a href="#approach" className="text-sm font-semibold text-[#5C5C5C] transition-colors hover:text-[#4A7C59]">{lang === 'id' ? 'Pendekatan' : 'Our Approach'}</a>
           <a href="#faq" className="text-sm font-semibold text-[#5C5C5C] transition-colors hover:text-[#4A7C59]">FAQ</a>
-          <Link to="/id/program" className="text-sm font-semibold text-[#5C5C5C] transition-colors hover:text-[#4A7C59]">{text(programLabel)}</Link>
+          <Link to={lang === 'id' ? '/id/program' : '/en/programs'} className="text-sm font-semibold text-[#5C5C5C] transition-colors hover:text-[#4A7C59]">{text(programLabel)}</Link>
         </nav>
 
         <div className="flex items-center gap-2">
@@ -46,7 +46,7 @@ export function LandingNavbar({ lang, onLanguageChange, onFormClick, programLabe
           <a href="#why" onClick={closeMenu} className="rounded-xl px-4 py-3 font-semibold text-[#2D4A3E] hover:bg-[#F6F1E7]">{lang === 'id' ? 'Mengapa Kami' : 'Why Us'}</a>
           <a href="#approach" onClick={closeMenu} className="rounded-xl px-4 py-3 font-semibold text-[#2D4A3E] hover:bg-[#F6F1E7]">{lang === 'id' ? 'Pendekatan' : 'Our Approach'}</a>
           <a href="#faq" onClick={closeMenu} className="rounded-xl px-4 py-3 font-semibold text-[#2D4A3E] hover:bg-[#F6F1E7]">FAQ</a>
-          <Link to="/id/program" onClick={closeMenu} className="rounded-xl px-4 py-3 font-semibold text-[#2D4A3E] hover:bg-[#F6F1E7]">{text(programLabel)}</Link>
+          <Link to={lang === 'id' ? '/id/program' : '/en/programs'} onClick={closeMenu} className="rounded-xl px-4 py-3 font-semibold text-[#2D4A3E] hover:bg-[#F6F1E7]">{text(programLabel)}</Link>
           <button type="button" onClick={() => { closeMenu(); onFormClick(); }} className="mt-2 rounded-xl bg-[#4A7C59] px-4 py-3 font-bold text-white">{lang === 'id' ? 'Daftar Sekarang' : 'Book Now'}</button>
         </nav>
       </div>

@@ -62,6 +62,9 @@ export const routeMap: Record<string, { id: string; en: string }> = {
   inclusion: { id: '/id/program-inklusi', en: '/en/inclusive-program' },
   blog: { id: '/id/blog', en: '/en/blog' },
   contact: { id: '/id/kontak', en: '/en/contact' },
+  landingBsd: { id: '/montessori-bsd', en: '/montessori-bsd' },
+  landingTk: { id: '/tk-montessori-serpong', en: '/tk-montessori-serpong' },
+  landingPreschool: { id: '/preschool-jelupang', en: '/preschool-jelupang' },
 };
 
 export const getRoute = (key: keyof typeof routeMap, lang: Lang) => routeMap[key][lang];
